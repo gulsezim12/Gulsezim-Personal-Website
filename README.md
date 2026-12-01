@@ -24,3 +24,14 @@ Some historical project sources are unavailable. The manga project uses the owne
 
 ## Assets and licenses
 Portrait supplied by the owner, who requested its publication. No external images, font downloads, trackers or third-party libraries are used. System fonts and original CSS decorations only. Do not redistribute the portrait independently without permission. Site source is submitted for educational assessment; no open-source license is asserted.
+## Live Website
+
+https://gulsezim-mylittleworld.freedev.app
+
+## Deployment
+
+- Hosting provider: InfinityFree
+- Hosting type: Free hosting and subdomain
+- Launch date: December 1, 2026
+- Release version: v1.0.0
+- Supported languages: Kazakh, Russian and English
