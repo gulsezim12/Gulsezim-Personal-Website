@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="description" content="A personal portfolio about education, creativity and technology."/>
+
+    <title>Gulsezim — My Little World</title>
+
+    <link rel="stylesheet" href="styles.css"/>
+
+    <script defer src="translations.js"></script>
+    <script defer src="script.js"></script>
+</head>
+
+<body data-page="contact">
+
+    <a class="skip" data-i18n="skip" href="#main">
+        Skip to content
+    </a>
+
+    <header class="header">
+        <div class="nav-wrap">
+
+            <a class="brand" href="index.html">
+                <span data-i18n="brand">Gulsezim</span>
+                <span aria-hidden="true">♡</span>
+            </a>
+
+            <nav aria-label="Main navigation" data-label="nav" id="navigation">
+
+                <a data-i18n="home" href="index.html">Home</a>
+
+                <a data-i18n="about" href="about.html">About me</a>
+
+                <a data-i18n="education" href="education.html">Education</a>
+
+                <a data-i18n="portfolio" href="portfolio.html">Portfolio</a>
+
+                <a data-i18n="hobbies" href="hobbies.html">Hobbies</a>
+
+                <a data-i18n="achievement" href="achievements.html">Achievements</a>
+
+                <a data-i18n="future" href="future.html">Future plans</a>
+
+                <a aria-current="page" data-i18n="contact" href="contact.html">
+                    Contact
+                </a>
+
+            </nav>
+
+            <div class="tools">
+
+                <div aria-label="Choose language" class="langs" data-label="lang" role="group">
+
+                    <button aria-pressed="false" data-lang="kk" lang="kk" type="button">
+                        KZ
+                    </button>
+
+                    <button aria-pressed="false" data-lang="ru" lang="ru" type="button">
+                        RU
+                    </button>
+
+                    <button aria-pressed="true" data-lang="en" lang="en" type="button">
+                        EN
+                    </button>
+
+                </div>
+
+                <button aria-controls="navigation"
+                        aria-expanded="false"
+                        aria-label="Menu"
+                        class="menu"
+                        data-label="menu"
+                        type="button">
+
+                    <span aria-hidden="true">☰</span>
+
+                </button>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+
+        <noscript>
+            <style>
+                @media (max-width: 850px) {
+                    .header nav {
+                        display: flex;
+                        position: static;
+                        flex-direction: row;
+                        flex-wrap: wrap;
+                    }
+
+                    .nav-wrap {
+                        flex-wrap: wrap;
+                    }
+
+                    .header nav {
+                        order: 3;
+                        flex-basis: 100%;
+                    }
+
+                    .menu,
+                    .langs {
+                        display: none;
+                    }
+
+                    .header {
+                        position: static;
+                    }
+                }
+            </style>
+
+            <p class="wrap">
+                English content is available. Enable JavaScript to switch languages.
+            </p>
+        </noscript>
+
+        <section class="wrap section" id="contact">
+
+            <div class="section-head">
+                <span aria-hidden="true" class="number">07 /</span>
+                <h1 data-i18n="contact">Contact</h1>
+            </div>
+
+            <div class="contact-panel">
+
+                <h2 data-i18n="connect">
+                    Let’s connect!
+                </h2>
+
+                <p data-i18n="contacttext">
+                    Thank you for visiting my little world.
+                    You can reach me through Outlook or explore my GitHub and LinkedIn profiles.
+                </p>
+
+                <div class="actions">
+
+                    <a class="button primary"
+                       href="https://github.com/gulsezim12"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <span data-i18n="github">GitHub profile</span> ↗
+
+                    </a>
+
+                    <a class="button secondary"
+                       data-i18n="webmail"
+                       href="https://outlook.office.com/mail/deeplink/compose?to=g_bilimzhankyzy%40kbtu.kz"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        Write in Outlook online
+
+                    </a>
+
+                    <a class="button secondary"
+                       href="https://www.linkedin.com/in/%D0%B1%D1%96%D0%BB%D1%96%D0%BC%D0%B6%D0%B0%D0%BD%D2%9B%D1%8B%D0%B7%D1%8B-%D0%B3%D2%AF%D0%BB%D1%81%D0%B5%D0%B7%D1%96%D0%BC-7322b7343/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <span data-i18n="linkedin">LinkedIn</span> ↗
+
+                    </a>
+
+                </div>
+
+                <p class="address">
+                    g_bilimzhankyzy@kbtu.kz
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="wrap section privacy" id="privacy">
+
+            <h2 data-i18n="privacy">Privacy</h2>
+
+            <p data-i18n="privacytext">
+
+                This educational portfolio publishes only approved
+                personal information. It has no registration,
+                contact form, analytics or tracking scripts.
+
+                The selected language is stored locally in your
+                browser when available.
+
+                The hosting provider may process technical
+                information needed to operate the site.
+
+                External services have their own privacy policies.
+
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="wrap footer-inner">
+
+            <p>
+                © 2026
+                <span data-i18n="brand">Gulsezim</span>
+                ·
+                <span data-i18n="footer">
+                    Created with care and creativity.
+                </span>
+                ♡
+            </p>
+
+            <a data-i18n="homeback" href="index.html">
+                Back to home
+            </a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

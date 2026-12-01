@@ -1,0 +1,4 @@
+Revision: separate HTML pages, portrait containment, updated content and contact links.
+PASS: node syntax checks for script.js and translations.js.
+PASS: all HTML pages have one H1, consistent translation keys, valid internal links.
+Pending: interactive browser and hosted checks, email delivery, external links, accessibility review and teacher approval.

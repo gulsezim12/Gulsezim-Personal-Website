@@ -1,0 +1,12 @@
+flowchart TD
+ V[Visitor browser] -->|HTTPS planned| H[InfinityFree static hosting]
+ H --> P[Eight HTML pages]
+ P --> I[index.html]
+ P --> S[about, education, portfolio, hobbies, achievements, future, contact]
+ P --> C[Shared styles.css]
+ P --> J[Shared script.js]
+ I --> A[assets/profile.jpg]
+ J --> T[translations.js: en, ru, kk]
+ J --> L[Optional localStorage]
+ J --> U[Current URL and internal link language parameters]
+ S --> E[External GitHub, LinkedIn and Outlook links]

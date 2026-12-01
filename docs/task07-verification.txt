@@ -1,0 +1,36 @@
+Task 07 verification — local source and Chromium
+PASS | JavaScript syntax | 2 JavaScript files
+PASS | Translation dictionaries | 110 nonempty matching keys per language
+PASS | HTML structure | 8 pages: one H1 and main, no duplicate IDs or skipped heading levels
+PASS | Local links and assets | 115 local references checked
+PASS | Translation references | 226 translation references; none missing
+PASS | Preservation checks | Portrait byte-identical; all external URLs unchanged
+BLOCKED | Browser page and language rendering | Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/task07_release/about.html?lang=en
+Call log:
+  - navigating to "file:///mnt/data/task07_release/about.html?lang=en", waiting until "load"
+
+BLOCKED | Language persistence regression | Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/task07_release/index.html?lang=en
+Call log:
+  - navigating to "file:///mnt/data/task07_release/index.html?lang=en", waiting until "load"
+
+BLOCKED | Skill label rendering | Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/task07_release/portfolio.html?lang=en
+Call log:
+  - navigating to "file:///mnt/data/task07_release/portfolio.html?lang=en", waiting until "load"
+
+BLOCKED | Storage failure fallback | Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/task07_release/index.html?lang=ru
+Call log:
+  - navigating to "file:///mnt/data/task07_release/index.html?lang=ru", waiting until "load"
+
+BLOCKED | Mobile menu interaction | Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/task07_release/index.html?lang=en
+Call log:
+  - navigating to "file:///mnt/data/task07_release/index.html?lang=en", waiting until "load"
+
+Total: 6/11 passed.
+Not tested: public HTTPS, external service delivery, independent user testing, Firefox/Edge, full contrast/performance audit.
+
+Additional Node.js VM checks with simulated DOM, URL and localStorage (not real browser tests):
+PASS | Mocked JavaScript regression | switch, URL update, refresh and navigation
+PASS | Mocked storage failure | URL retains Kazakh with storage blocked
+PASS | Mocked invalid language | saved supported language used
+
+Overall: 9 passed check groups, 5 blocked browser groups; no assertion failures in completed checks.
