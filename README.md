@@ -33,5 +33,16 @@ https://gulsezim-mylittleworld.freedev.app
 - Hosting provider: InfinityFree
 - Hosting type: Free hosting and subdomain
 - Launch date: December 1, 2026
-- Release version: v1.0.0
+- Release version: v1.1.0
+- Last content update: December 2, 2026
 - Supported languages: Kazakh, Russian and English
+
+## Version 1.1.0 Improvements
+
+- Expanded hobbies and musical interests.
+- Added guitar playing, manga and manhwa.
+- Added art school and online school experience.
+- Expanded academic and career plans.
+- Added three academic software projects.
+- Updated content in all three languages.
+- Preserved the original design and architecture.
